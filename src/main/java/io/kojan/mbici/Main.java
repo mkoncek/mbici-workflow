@@ -22,6 +22,7 @@ import io.kojan.mbici.report.ReportCommand;
 import io.kojan.mbici.subject.LocalSubjectCommand;
 import io.kojan.mbici.workspace.ConfigCommand;
 import io.kojan.mbici.workspace.InitCommand;
+import io.kojan.mbici.workspace.ListCommand;
 import io.kojan.mbici.workspace.LogCommand;
 import io.kojan.mbici.workspace.RunCommand;
 import io.kojan.mbici.workspace.ShellCommand;
@@ -40,6 +41,7 @@ import picocli.CommandLine.IVersionProvider;
         name = "mbi",
         subcommands = {
             InitCommand.class,
+            ListCommand.class,
             ConfigCommand.class,
             RunCommand.class,
             LogCommand.class,
