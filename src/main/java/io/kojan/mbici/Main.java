@@ -21,6 +21,7 @@ import io.kojan.mbici.generate.GenerateCommand;
 import io.kojan.mbici.report.ReportCommand;
 import io.kojan.mbici.subject.LocalSubjectCommand;
 import io.kojan.mbici.workspace.ConfigCommand;
+import io.kojan.mbici.workspace.GitCommand;
 import io.kojan.mbici.workspace.InitCommand;
 import io.kojan.mbici.workspace.ListCommand;
 import io.kojan.mbici.workspace.LogCommand;
@@ -43,6 +44,7 @@ import picocli.CommandLine.IVersionProvider;
             InitCommand.class,
             ListCommand.class,
             ConfigCommand.class,
+            GitCommand.class,
             RunCommand.class,
             LogCommand.class,
             ValidateCommand.class,
